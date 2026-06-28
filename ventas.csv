@@ -1,0 +1,2 @@
+idVenta,vehiculoId,marca,modelo,precioVenta,comision,cedulaCliente,clienteNombre,vendedor,fecha
+1,1,Chevrolet,Dmax,13000.00,390.00,12345,Ruben,Jose,2026-06-23 22:31:44
